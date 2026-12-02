@@ -118,7 +118,7 @@ const Events = () => {
       about: `A firmware program is embedded in non-volatile storage on a computer's motherboard. It controls how computing devices, ranging from cloud servers to resource-constrained Internet of Things (IoT) platforms, start their boot processes and interact with their operating systems after power-on. The Unified Extensible Firmware Interface (UEFI) is an open standard for computing system firmware architecture specification. The TianoCore community maintains reference implementations of various components of the UEFI specification, for example, EDK II. This has resulted in a vibrant and mature Open-Source Ecosystem (OSE) with a significant impact on global security, safety, and privacy. Given the widespread use of the TianoCore repositories, security vulnerabilities may be leveraged by malicious actors and cyber-criminals to develop exploits that could cause potentially massive-scale harm to individuals, businesses, and the public sectors, including critical infrastructure. A recent $1.2M project (2025-2027) sponsored by the U.S. National Science Foundation (NSF), named TianoShield, aims to enhance the state of security of the TianoCore OSE and improve its overall open-source development process and practices. FirmVuln26 will focus on improvements, new results, and open problems in protecting the TianoCore OSE by using the TianoShield project as the anchor, while welcoming talks from other participants and stakeholders in the firmware world.`,
       callForTalks: {
         description: `If you are interested in delivering a talk at FirmVuln26, please email your proposed talk title and abstract (150-250 words) to `,
-        email: 'amoin@uccs.edu',
+        email: 'moin@purdue.edu',
         deadlineSubmission: 'March 20th, 2026',
         deadlineNotification: 'March 31st, 2026',
         additionalInfo: `3 PC members will review each proposal. Please specify the type of talk (e.g., technical, tutorial, tool demo, etc.) in your email. The overall theme of the workshop is Firmware Security (e.g., the UEFI Firmware security).`,
@@ -404,8 +404,8 @@ const Events = () => {
         https://fta26.hotcrp.com
       </a>
       {' '}before the submission deadline. For questions, please email{' '}
-      <a href="mailto:amoin@uccs.edu" className="text-primary-600 hover:text-primary-700 hover:underline font-medium">
-        amoin@uccs.edu
+      <a href="mailto:moin@purdue.edu" className="text-primary-600 hover:text-primary-700 hover:underline font-medium">
+        moin@purdue.edu
       </a>
       {' or '}
       <a href="mailto:amachiry@purdue.edu" className="text-primary-600 hover:text-primary-700 hover:underline font-medium">
